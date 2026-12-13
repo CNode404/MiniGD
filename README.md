@@ -1,4 +1,6 @@
 **MiniGD** by **CNode404**
+<img width="128" height="128" alt="Picsart_26-12-13_15-00-49-041" src="https://github.com/user-attachments/assets/02411bb4-a62f-4d91-b014-22d09c5b397f" />
+
 * **about the game** 
 * This is my first game, inspired by Geometry Dash. The game is still under development, so if anyone has any suggestions or feedback, please message me on Discord.
 
